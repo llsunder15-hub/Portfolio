@@ -14,8 +14,8 @@ A collection of university projects and independent research in software develop
 | [Mount Rainier Landslide Analysis](mount-rainier-landslides/) | ArcGIS Pro, spatial risk modeling | Original maps, methodology |
 | [Plant Phenology](plant-phenology/) | Statistical regression; 124 analyzed observations | Original figure, case study |
 | [Financial Budget Buddy](financial-budget-buddy/) | Java, SQLite, AI chatbot; five-person team | Case study |
-
 | [NFL QB EPA vs. Salary](qb-epa-salary/) | R, ggplot2, linear regression; 46 quarterbacks across 32 teams | Case study, aggregate findings and R code |
+| [Seattle Graffiti Geographic Visualization](seattle-graffiti-dashboard/) | ArcGIS Dashboards, GIS; 7 council districts and approximately 2,300 flagged reports | [Live interactive dashboard](https://www.arcgis.com/apps/dashboards/5fcdfeb4b9aa48e9ab5752c98f58200e) |
 
 ## Notes on reproducibility
 Code and visualizations are provided where available. The LLM repository snapshot and school survey data are intentionally excluded from this public portfolio; follow each project's data instructions. Some older projects are documented as case studies because their original source files are unavailable. Team projects are identified as such rather than presented as individually authored work.
