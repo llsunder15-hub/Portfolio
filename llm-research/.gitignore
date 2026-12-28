@@ -1,0 +1,5 @@
+data/*.csv
+llm_outputs/
+figures_generated/
+LLM_Colab_Results.zip
+.ipynb_checkpoints/

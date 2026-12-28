@@ -1,0 +1,20 @@
+NFL Advanced Stats: Free 2025 Sample, Sports Data Depot, built 2026-11-20
+
+SOURCE
+Play-by-play data from nflverse (https://github.com/nflverse/nflverse-data),
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+Expected points (EPA) and expected pass rate come from nflverse's own models.
+
+CHANGES MADE
+Sports Data Depot selected offensive pass and rush plays, summarized them by
+team, and added its own metrics (opponent-adjusted EPA, PROE and rate stats).
+No play-level rows are included.
+
+NOT INCLUDED
+No FTN charting data, NFL Next Gen Stats, ESPN QBR, Pro Football Reference
+data, betting odds or lines. No NFL or team logos or marks.
+
+DISCLAIMER
+Provided as-is, with no warranty of accuracy. Not affiliated with or endorsed
+by the NFL or nflverse. Historical statistics only: no picks or projections.

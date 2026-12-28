@@ -1,0 +1,2 @@
+# Data access
+The December 3, 2026 research snapshot was provided for an independent study. The original row-level repository data, literature catalog and reference cluster assignments are not redistributed here. Place authorized copies of `open_weight_llms.csv`, `llm_survey_papers.csv` and `reference_cluster_ids.csv` in this directory to run the notebook. The standalone script needs only the first CSV. The input checksum in the notebook verifies the original snapshot. Do not assume repository counts represent independently trained models.
