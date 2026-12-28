@@ -11,7 +11,7 @@ A collection of university projects and independent research in software develop
 | [U.S. Airport Network](airport-network/) | R, igraph, centrality; 755 raw nodes | Portfolio analysis script |
 | [Edmonds School District Survey](edmonds-school-district/) | Tableau, data preparation, Java/OOP concepts; 4,000+ survey records | Case study, extracted calculations |
 | [Gridiron Intelligence](nfl-analytics/) | Python, PCA, K-means; 544 training observations | Notebook, licensed data, figures |
-| [Mount Rainier Landslide Analysis](mount-rainier-landslides/) | ArcGIS Pro, spatial risk modeling | Original maps, methodology |
+| [Mount Rainier Landslide Analysis](mount-rainier-landslides/) | ArcGIS Pro, spatial risk modeling; 10 m DEM, ~23% high-vulnerability area (reported) | Original maps, quantitative findings, methodology |
 | [Plant Phenology](plant-phenology/) | Statistical regression; 124 analyzed observations | Original figure, case study |
 | [Financial Budget Buddy](financial-budget-buddy/) | Java, SQLite, AI chatbot; five-person team | Case study |
 | [NFL QB EPA vs. Salary](qb-epa-salary/) | R, ggplot2, linear regression; 46 quarterbacks across 32 teams | Case study, aggregate findings and R code |
