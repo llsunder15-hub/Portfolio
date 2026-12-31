@@ -9,10 +9,12 @@ I'm interested in software engineering, data analytics, and technical training o
 
 ## Selected projects
 
-These eight projects are featured on my resume. Each project folder explains the objective, methods, results, and available evidence.
+These ten projects include independent business-oriented software prototypes and selected academic work. Each project folder explains the objective, methods, results, and available evidence.
 
 | Project | Technical contribution and scale | Explore |
 |---|---|---|
+| **RetailOps — Retail Operations Intelligence** | Java 17, REST, OOP; processed **541,909 transaction rows** and reconciled **£9.77M net booked sales**; built sales, returns, customer segmentation and demand-coverage dashboards. | [Code and dashboard](retailops/) · [Test results](retailops/docs/TEST_RESULTS.md) |
+| **FleetForecast — Rental Demand Planning** | Python, FastAPI, scikit-learn; modeled **17,379 real hourly Capital Bikeshare observations**, reducing held-out MAE by **43.43%** versus the seasonal baseline. | [Code and dashboard](fleetforecast/) · [Metrics](fleetforecast/artifacts/metrics.json) |
 | **Open-Weight LLM Research** | Python, MCA, K-means; analyzed **8,431 repository records** across 50 fields, modeled 6,526 complete records and identified 8 profiles. | [Case study](llm-research/) · [Paper](llm-research/research-paper.pdf) · [Notebook](llm-research/llm-analysis.ipynb) |
 | **Seattle Street Network Analysis** | R, igraph, GIS; processed 34,486 source records into **17,225 nodes and 26,382 unique edges**; centrality, Louvain communities and edge-removal simulations. | [Live report](https://llsunder15-hub.github.io/Seattle-Street-Network-Analysis/) · [Documentation](seattle-street-network/) |
 | **Edmonds School District Survey** | Tableau, Java/OOP concepts; analyzed **4,000+ survey records**, developed calculated fields and comparative visualizations in a team project, and designed modular data-processing logic. | [Case study](edmonds-school-district/) · [Tableau calculations](edmonds-school-district/tableau-calculations.md) |
@@ -44,4 +46,4 @@ These eight projects are featured on my resume. Each project folder explains the
 
 ## Source and reproducibility notes
 
-Project-level READMEs describe the available data, code, dependencies and limitations. Some original datasets are excluded due to access or confidentiality restrictions, and some older projects are documented as case studies rather than runnable applications. Team contributions are credited in the corresponding project documentation. Reported findings are exploratory, not necessarily independently validated. The 8,431 model repository records in the research project are distinct from my approximately 50 personally evaluated AI models.
+RetailOps and FleetForecast are independent, AI-assisted portfolio prototypes; their historical data can be reproduced using the provided source download scripts. They are not live deployments or employer-sponsored projects. Project-level READMEs describe the available data, code, dependencies and limitations. Some original datasets are excluded due to access or confidentiality restrictions, and some older projects are documented as case studies rather than runnable applications. Team contributions are credited in the corresponding project documentation. Reported findings are exploratory, not necessarily independently validated. The 8,431 model repository records in the research project are distinct from my approximately 50 personally evaluated AI models.

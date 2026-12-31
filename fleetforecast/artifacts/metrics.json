@@ -1,0 +1,173 @@
+{
+  "partitions": [
+    {
+      "name": "Training",
+      "rows": 13003,
+      "from": "2011-01-01T00:00:00",
+      "to": "2012-06-30T23:00:00"
+    },
+    {
+      "name": "Validation",
+      "rows": 2208,
+      "from": "2012-07-01T00:00:00",
+      "to": "2012-09-30T23:00:00"
+    },
+    {
+      "name": "Test",
+      "rows": 2168,
+      "from": "2012-10-01T00:00:00",
+      "to": "2012-12-31T23:00:00"
+    }
+  ],
+  "candidate_models": [
+    {
+      "config": {
+        "max_leaf_nodes": 15,
+        "learning_rate": 0.08,
+        "max_iter": 200,
+        "l2_regularization": 2
+      },
+      "validation": {
+        "mae": 39.130443095678004,
+        "rmse": 60.220969151025265,
+        "r2": 0.9320672684774919,
+        "wape_pct": 13.570335371803086
+      }
+    },
+    {
+      "config": {
+        "max_leaf_nodes": 31,
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "l2_regularization": 4
+      },
+      "validation": {
+        "mae": 38.937894603157375,
+        "rmse": 61.648023831123076,
+        "r2": 0.9288095208782523,
+        "wape_pct": 13.50356005795215
+      }
+    },
+    {
+      "config": {
+        "max_leaf_nodes": 63,
+        "learning_rate": 0.05,
+        "max_iter": 300,
+        "l2_regularization": 8
+      },
+      "validation": {
+        "mae": 39.814561410315264,
+        "rmse": 62.87216777287266,
+        "r2": 0.9259541937957907,
+        "wape_pct": 13.80758581491513
+      }
+    }
+  ],
+  "selected_config": {
+    "max_leaf_nodes": 31,
+    "learning_rate": 0.08,
+    "max_iter": 250,
+    "l2_regularization": 4
+  },
+  "validation": {
+    "mae": 38.937894603157375,
+    "rmse": 61.648023831123076,
+    "r2": 0.9288095208782523,
+    "wape_pct": 13.50356005795215
+  },
+  "test": {
+    "mae": 49.715553556709956,
+    "rmse": 74.61768265189662,
+    "r2": 0.8629866360661129,
+    "wape_pct": 22.680815985704918
+  },
+  "baseline_test": {
+    "mae": 87.87841515993455,
+    "rmse": 129.49797721304103,
+    "r2": 0.5873276378498902,
+    "wape_pct": 40.09115901896352
+  },
+  "baseline_validation": {
+    "mae": 126.62092888043927,
+    "rmse": 169.783212772374,
+    "r2": 0.46002569832518814,
+    "wape_pct": 43.91180712662501
+  },
+  "mae_improvement_pct": 43.42688876872665,
+  "interval_radius": 100.5464889884372,
+  "test_interval_coverage_pct": 85.56273062730627,
+  "importance": [
+    {
+      "feature": "hour",
+      "mae_increase": 131.79681937616198
+    },
+    {
+      "feature": "hour_sin",
+      "mae_increase": 46.2378473513559
+    },
+    {
+      "feature": "weekday",
+      "mae_increase": 30.410076614610734
+    },
+    {
+      "feature": "hour_cos",
+      "mae_increase": 24.19224898407998
+    },
+    {
+      "feature": "workingday",
+      "mae_increase": 17.652434883239295
+    },
+    {
+      "feature": "humidity",
+      "mae_increase": 11.441983270643084
+    },
+    {
+      "feature": "weather",
+      "mae_increase": 3.5347272747949297
+    },
+    {
+      "feature": "atemp",
+      "mae_increase": 2.1642729368090223
+    },
+    {
+      "feature": "holiday",
+      "mae_increase": 0.8032874499752154
+    },
+    {
+      "feature": "temp",
+      "mae_increase": 0.7440951208987366
+    },
+    {
+      "feature": "month_cos",
+      "mae_increase": 0.5935608508620476
+    },
+    {
+      "feature": "wind",
+      "mae_increase": 0.5524656394084744
+    },
+    {
+      "feature": "month",
+      "mae_increase": 0.15815514790615737
+    },
+    {
+      "feature": "year_offset",
+      "mae_increase": 0.0
+    },
+    {
+      "feature": "month_sin",
+      "mae_increase": -0.024588539470521198
+    }
+  ],
+  "target": "rentals per recorded hour",
+  "audit": {
+    "source_rows": 17379,
+    "valid_rows": 17379,
+    "invalid_rows": 0,
+    "duplicate_hours": 0,
+    "missing_clock_hours": 165,
+    "first": "2011-01-01T00:00:00",
+    "last": "2012-12-31T23:00:00",
+    "sha256": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f"
+  },
+  "sklearn_version": "1.8.0"
+}
